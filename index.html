@@ -1,0 +1,154 @@
+<!doctype html>
+<!-- Independent fictional portfolio demo. Research, not affiliations:
+Pachaiyappas Silks: https://pachaiyappas.in/products/cream-white-gold-zari-butta-lines-and-silk-thread-lines-dark-yellow-meena-work-rettapet-border-traditional-silk-saree
+Product specs separate cloth, border, pallu and blouse piece; this demo uses those fields in a compact swatch comparison.
+Indriya: https://www.myindriya.in/product-page/kamakshi-chilli-red-kanchivaram-handloom-pure-silk-saree
+Measurements, care and display-colour caveats are considered before purchase. The demo makes these scannable and labels illustrations honestly.
+Sri Sarvalakshmi Silks: https://www.kanchipurampattu.com/
+Collection browsing leads to an inquiry. Here browsing leads to a local shortlist, not a real transaction.
+Context checked against https://kancheepuram.nic.in/about-district/gi-tag-product-kancheevaram-silks-and-sarees/
+-->
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanchi Swatch Room | Kanchipuram handloom catalogue demo</title>
+<meta name="description" content="A fictional Kanchipuram handloom catalogue concept. Inspect sample borders, pallu colours and blouse pieces without placing an order."><meta name="robots" content="noindex,follow">
+<style>
+:root{color-scheme:light;--linen:#f4e9d5;--ink:#281e26;--berry:#3e1830;--gold:#eec46b;--rust:#913047;--line:#bba88f;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,sans-serif}
+*{box-sizing:border-box} [hidden]{display:none!important}
+body{margin:0;background:var(--linen);color:var(--ink);font:1rem/1.6 var(--sans)}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:normal;line-height:1.05}
+a{color:inherit;text-underline-offset:.22em}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(100% - 2rem,72rem);margin:auto}
+.notice{color:#321c29;background:var(--gold);font-size:.83rem;text-align:center;padding:.45rem 1rem;font-weight:650}
+header{background:var(--berry);color:var(--linen)}
+nav{display:flex;gap:1rem 1.75rem;align-items:center;justify-content:space-between;padding:1rem 0;border-bottom:1px solid #926a82;flex-wrap:wrap}
+.brand{text-decoration:none;font:1.45rem/1.1 var(--serif)}
+.brand small{font:600 .7rem var(--sans);display:block;margin-top:.25rem;color:var(--gold)}
+.navlinks{display:flex;gap:1.1rem;flex-wrap:wrap}
+.navlinks a{min-height:44px;display:flex;align-items:center;font-size:.9rem}
+.hero{background:var(--berry);color:var(--linen)}
+.hero-inner{display:grid;grid-template-columns:1fr 1.08fr;align-items:center;gap:clamp(1rem,4vw,4rem);padding:clamp(2.5rem,7vw,6rem) 0}
+.hero h1{font-size:clamp(3.45rem,8vw,7.5rem);line-height:.89;letter-spacing:-.08em;max-width:8ch}
+.lede{margin:1.5rem 0;color:#f1dbc9;max-width:34ch}
+.cta{display:inline-flex;min-height:3rem;align-items:center;justify-content:center;border:1px solid transparent;background:var(--gold);color:#311b28;padding:.55rem 1rem;text-decoration:none;font-weight:700}
+.cta:hover{background:#fce1a2}
+.hero figure{min-width:0}
+.hero svg{width:100%;height:auto;display:block}
+figcaption{color:#f1dbc9;font-size:.82rem;text-align:right}
+.catalog{padding:clamp(2.5rem,7vw,5.5rem) 0;}
+.catalog h2,.guide h2{font-size:clamp(2.15rem,5vw,4rem);letter-spacing:-.055em}
+.intro{margin-top:.6rem;max-width:59ch;color:#523642}
+.controls{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.5rem 0 1rem}
+.controls button{flex:0 1 auto;min-height:3rem;padding:.4rem 1rem;background:transparent;border:1px solid var(--ink);color:var(--ink)}
+.controls button[aria-pressed="true"]{background:var(--berry);color:white}
+.swatches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+article{min-width:0}
+article[hidden]{display:none}
+.sample{height:clamp(7rem,16vw,11rem);position:relative;background:var(--weave);display:grid;align-content:end;overflow:hidden;border:1px solid #aa8f73;}
+.sample::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#fff0 0 5px,#fff2 6px 7px),repeating-linear-gradient(0deg,#fff0 0 6px,#fff1 7px 8px);pointer-events:none}
+.sample svg{width:100%;height:2.4rem;position:relative;display:block;background:var(--border);color:#f6cb6f}
+article h3{font-size:clamp(1.6rem,3vw,2.15rem);margin:.65rem 0 .3rem}
+article .note{color:#523642;font-size:.9rem;min-height:2.8em}
+dl{margin:.8rem 0}
+dl div{border-top:1px solid var(--line);padding:.33rem 0;display:grid;grid-template-columns:4rem minmax(0,1fr);gap:.55rem;font-size:.88rem}
+dt{font-weight:750}dd{margin:0}
+.pick{background:none;color:var(--berry);border:1px solid var(--berry);min-height:44px;padding:.4rem .65rem;font-weight:650}
+.pick[aria-pressed="true"]{background:var(--berry);color:white}
+output{display:block;margin-top:1rem;padding:1rem;background:#e7d5b5;border-left:4px solid var(--rust);min-height:3.5rem}
+.guide{padding:clamp(2rem,6vw,4rem) 0;border-top:1px solid var(--line);display:grid;grid-template-columns:.8fr 1.2fr;gap:1rem 3rem}
+details{border-bottom:1px solid var(--line)}
+summary{font-weight:700;cursor:pointer;padding:.75rem 0;min-height:44px}
+details p{padding:0 0 1rem;max-width:54ch}
+footer{padding:1rem 0 2rem;background:#342031;color:#fff2dd}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap}
+footer a{display:flex;align-items:center;min-height:44px}
+.skip{position:absolute;top:.5rem;left:.5rem;background:white;color:#281e26;padding:.55rem .8rem;transform:translateY(-200%);z-index:8}.skip:focus{transform:none}
+@media(max-width:55rem){.hero-inner{grid-template-columns:1fr 1fr}.hero h1{font-size:clamp(2.9rem,8.5vw,6rem)}}
+@media(max-width:44rem){.swatches{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:37rem){.hero-inner,.guide{grid-template-columns:1fr}.hero figure{max-width:31rem;justify-self:center}.hero h1{font-size:clamp(3rem,13vw,5.25rem)}}
+@media(max-width:31rem){.swatches{grid-template-columns:1fr;gap:2rem}.sample{height:9rem}article .note{min-height:0}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="notice">Fictional shop concept · Illustrated samples, nothing for sale</div>
+<header><nav class="wrap" aria-label="Main navigation">
+<a class="brand" href="#main">Kanchi Swatch Room<small>Kanchipuram, Tamil Nadu</small></a>
+<div class="navlinks"><a href="#collection">Swatches</a><a href="#reading">Reading a saree</a></div>
+</nav></header>
+<main id="main">
+<section class="hero"><div class="wrap hero-inner">
+<div><h1>See the saree in parts.</h1><p class="lede">Start with the body colour. Then look at the border, the pallu and the blouse piece before you shortlist.</p><a class="cta" href="#collection">Browse the swatches <span aria-hidden="true">&nbsp;↓</span></a></div>
+<figure>
+<svg viewBox="0 0 620 525" role="img" aria-label="Original illustration of three folded silk swatches in plum, mustard and indigo">
+<defs>
+<pattern id="threads" width="9" height="7" patternUnits="userSpaceOnUse"><path d="M0 .5h9M.5 0v7" fill="none" stroke="#fff" stroke-opacity=".12"/></pattern>
+<pattern id="butta" width="36" height="39" patternUnits="userSpaceOnUse"><path d="M17 8q12 11 0 17q-11-6 0-17zm0 6v9M12 28h10" fill="none" stroke="#f8c16f" stroke-width="1.5" stroke-opacity=".76"/></pattern>
+<pattern id="checks" width="29" height="26" patternUnits="userSpaceOnUse"><path d="M0 1h29M1 0v26" fill="none" stroke="#ffe0a3" stroke-opacity=".54" stroke-width="1.4"/></pattern>
+<pattern id="reed" width="31" height="20" patternUnits="userSpaceOnUse"><path d="m0 20 15.5-20L31 20M6 20l9.5-12L25 20" fill="none" stroke="#f8d08b" stroke-width="1.5"/></pattern>
+<pattern id="border-thread" width="8" height="33" patternUnits="userSpaceOnUse"><path d="M2 0v33M5 0v33" stroke="#fff3b4" stroke-opacity=".37"/></pattern>
+</defs>
+<path d="M75 100H571M75 405H571M85 62v389M550 62v389" fill="none" stroke="#8b5778" stroke-dasharray="4 8"/>
+<g transform="translate(242 53) rotate(21)">
+<path d="M15 0h251v319H15q-14 0-14-14V14Q1 0 15 0Z" fill="#b47a35"/>
+<path d="M15 0h251v319H15q-14 0-14-14V14Q1 0 15 0Z" fill="url(#checks)"/>
+<path d="M5 278h261v41H14q-9 0-9-9z" fill="#652441"/><path d="M5 286h257v23H5z" fill="url(#border-thread)"/>
+</g>
+<g transform="translate(106 91) rotate(-12)">
+<path d="M9 0h243v319H9q-9 0-9-9V9q0-9 9-9z" fill="#32385c"/>
+<path d="M9 0h243v319H9q-9 0-9-9V9q0-9 9-9z" fill="url(#threads)"/>
+<path d="M9 15h223v236H9z" fill="url(#butta)"/><path d="M0 262h252v50H0z" fill="#635980"/><path d="M0 271h252v24H0z" fill="url(#reed)"/>
+</g>
+<g transform="translate(209 127) rotate(3)">
+<path d="M11 0h240v340H11Q0 340 0 329V11Q0 0 11 0Z" fill="#913047"/>
+<path d="M11 0h240v340H11Q0 340 0 329V11Q0 0 11 0Z" fill="url(#threads)"/>
+<path d="M4 11h247v248H4z" fill="url(#butta)"/>
+<path d="M0 266h251v68H0z" fill="#55263a"/>
+<path d="M0 270H251M0 277H251M0 324H251" fill="none" stroke="#f8c16f" stroke-width="2"/>
+<path d="M0 290h251v25H0z" fill="url(#reed)"/>
+<path d="M251 2v336h12V2Z" fill="#713247"/><path d="M253 4v330M259 4v330" stroke="#bf6c71" fill="none"/>
+</g>
+</svg>
+<figcaption>Body, border and end panel · Original cloth study</figcaption>
+</figure></div></section>
+<section class="wrap catalog" id="collection">
+<h2>Three swatches, side by side</h2><p class="intro">Filter by occasion, or keep all three in view. Colours are diagrams, not photographs of stock.</p>
+<div class="controls" data-js-only hidden role="group" aria-label="Filter swatches"><button type="button" aria-pressed="true" data-filter="all">All swatches</button><button type="button" aria-pressed="false" data-filter="wedding">Wedding</button><button type="button" aria-pressed="false" data-filter="festival">Festival</button></div>
+<div class="swatches">
+<article data-occasion="wedding">
+<div class="sample" style="--weave:#913047;--border:#542335"><svg aria-hidden="true" viewBox="0 0 180 36" preserveAspectRatio="none"><path d="M0 4H180M0 31H180M0 26l15-15 15 15 15-15 15 15 15-15 15 15 15-15 15 15 15-15 15 15 15-15 15 15" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div>
+<h3>Crushed mulberry</h3><p class="note">Wide border, small buttas. Wedding sample.</p>
+<dl><div><dt>Body</dt><dd>Mulberry</dd></div><div><dt>Border</dt><dd>Plum with temple points</dd></div><div><dt>Pallu</dt><dd>Plum with metallic bands</dd></div><div><dt>Blouse</dt><dd>Plum, 0.8 m sample piece</dd></div></dl>
+<button class="pick" type="button" aria-pressed="false" data-pick="Crushed mulberry" aria-label="Shortlist Crushed mulberry" hidden>Shortlist</button>
+</article>
+<article data-occasion="festival">
+<div class="sample" style="--weave:#ce9530;--border:#764124"><svg aria-hidden="true" viewBox="0 0 180 36" preserveAspectRatio="none"><path d="M0 6h180M0 30h180M0 18h180M5 8v20M18 8v20M31 8v20M44 8v20M57 8v20M70 8v20M83 8v20M96 8v20M109 8v20M122 8v20M135 8v20M148 8v20M161 8v20M174 8v20" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></div>
+<h3>Turmeric checks</h3><p class="note">Small checks and a narrow edge. Festival sample.</p>
+<dl><div><dt>Body</dt><dd>Turmeric and rust checks</dd></div><div><dt>Border</dt><dd>Rust with fine stripes</dd></div><div><dt>Pallu</dt><dd>Rust with a checked panel</dd></div><div><dt>Blouse</dt><dd>Rust, 0.8 m sample piece</dd></div></dl>
+<button class="pick" type="button" aria-pressed="false" data-pick="Turmeric checks" aria-label="Shortlist Turmeric checks" hidden>Shortlist</button>
+</article>
+<article data-occasion="festival wedding">
+<div class="sample" style="--weave:#3d456b;--border:#554154"><svg aria-hidden="true" viewBox="0 0 180 36" preserveAspectRatio="none"><path d="M0 5h180M0 31h180M10 18l7-7 7 7-7 7zM36 18l7-7 7 7-7 7zM62 18l7-7 7 7-7 7zM88 18l7-7 7 7-7 7zM114 18l7-7 7 7-7 7zM140 18l7-7 7 7-7 7zM166 18l7-7 7 7-7 7z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></div>
+<h3>Rain indigo</h3><p class="note">A plain body and a patterned edge. Both occasions.</p>
+<dl><div><dt>Body</dt><dd>Deep indigo</dd></div><div><dt>Border</dt><dd>Muted violet with diamonds</dd></div><div><dt>Pallu</dt><dd>Violet with indigo stripes</dd></div><div><dt>Blouse</dt><dd>Indigo, 0.8 m sample piece</dd></div></dl>
+<button class="pick" type="button" aria-pressed="false" data-pick="Rain indigo" aria-label="Shortlist Rain indigo" hidden>Shortlist</button>
+</article>
+</div><output id="shortlist" aria-live="polite" hidden>No swatches shortlisted. Your list stays on this page.</output>
+</section>
+<section class="wrap guide" id="reading"><div><h2>Read the weave</h2><p class="intro">Three things to ask about before choosing a real piece.</p></div><div>
+<details><summary>What is the pallu?</summary><p>The pallu is the end panel that usually falls over the shoulder. A plain body can look quite different once the pallu is opened out. Ask to see all three areas together under neutral light.</p></details>
+<details><summary>Does the blouse piece match?</summary><p>It can match the body, echo the border or be a separate contrast. Confirm its length and whether it is attached before you hand it over for tailoring.</p></details>
+<details><summary>What should I check with a seller?</summary><p>Ask which materials are used in the cloth and zari, what documentation is available, and what care and return terms apply. This demo has no certifications or products in stock.</p></details>
+</div></section></main>
+<footer><div class="wrap"><p>Kanchi Swatch Room · Fictional catalogue, not a retailer.</p><a href="https://vk64.vercel.app/work">Back to Kaleeswaran V’s portfolio</a></div></footer>
+<script>
+const filters=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('[data-occasion]')],picks=[...document.querySelectorAll('[data-pick]')],result=document.querySelector('#shortlist'),chosen=new Set();
+document.querySelector('[data-js-only]').hidden=false;result.hidden=false;picks.forEach(b=>{b.hidden=false});
+function render(){result.textContent=chosen.size?'Shortlist ('+chosen.size+'): '+[...chosen].join(', ')+'. Nothing was sent.':'No swatches shortlisted. Your list stays on this page.'}
+filters.forEach(b=>b.addEventListener('click',()=>{filters.forEach(o=>o.setAttribute('aria-pressed',String(o===b)));cards.forEach(c=>{c.hidden=b.dataset.filter!=='all'&&!c.dataset.occasion.split(' ').includes(b.dataset.filter)});}));
+picks.forEach(b=>b.addEventListener('click',()=>{const name=b.dataset.pick;const selected=!chosen.has(name);selected?chosen.add(name):chosen.delete(name);b.textContent=selected?'Shortlisted':'Shortlist';b.setAttribute('aria-pressed',String(selected));render();}));
+</script></body></html>
